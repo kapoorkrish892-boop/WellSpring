@@ -1,0 +1,6 @@
+[
+    {"id":"gp","name":"General Practice","items":["Consultations","Chronic care","Preventive checks"]},
+    {"id":"immunisations","name":"Immunisations","items":["Childhood","Travel","Flu"]},
+    {"id":"family","name":"Family Health","items":["Women’s & men’s health","Paediatrics","Education"]}
+  ]
+  

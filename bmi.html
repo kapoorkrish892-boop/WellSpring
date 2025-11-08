@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<script defer src="assets/js/scroll.js"></script>
+
+<head>
+    <meta charset="utf-8" />
+    <title>BMI Calculator | WellSpring Family Clinic</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Calculate your Body Mass Index (BMI) quickly and safely." />
+    <link rel="icon" href="favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/layout.css" />
+    <link rel="stylesheet" href="assets/css/components.css" />
+    <link rel="stylesheet" href="assets/css/animations.css" />
+    <link rel="stylesheet" href="assets/css/utilities.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+    <script defer src="assets/js/inject.js"></script>
+    <script defer src="assets/js/bmi.js"></script>
+    <script defer src="assets/js/validate.js"></script>
+</head>
+
+<body>
+    <div data-include="partials/header.html"></div>
+
+    <main id="main" class="container">
+        <header class="page-header reveal">
+            <h1>Body Mass Index (BMI) Calculator</h1>
+            <p class="muted">Enter your height and weight to estimate your BMI.</p>
+        </header>
+
+        <form id="bmi-form" class="card max-500 reveal" novalidate>
+            <div class="form-row">
+                <label for="height">Height</label>
+                <div class="input-group">
+                    <input id="height" name="height" type="number" inputmode="decimal" step="0.1" min="0" required
+                        placeholder="e.g., 170" aria-describedby="height-help">
+                    <select id="height-unit" name="heightUnit" aria-label="Height unit">
+                        <option value="cm" selected>cm</option>
+                        <option value="m">m</option>
+                    </select>
+                </div>
+                <small id="height-help" class="muted">Enter height in centimetres or metres.</small>
+            </div>
+
+            <div class="form-row">
+                <label for="weight">Weight</label>
+                <div class="input-group">
+                    <input id="weight" name="weight" type="number" inputmode="decimal" step="0.1" min="0" required
+                        placeholder="e.g., 65" aria-describedby="weight-help">
+                    <span class="unit">kg</span>
+                </div>
+                <small id="weight-help" class="muted">Enter weight in kilograms.</small>
+            </div>
+
+            <button class="btn" type="submit">Calculate BMI</button>
+
+            <div class="alert mt" role="status" aria-live="polite" id="bmi-output"></div>
+            <p class="muted text-sm mt">Categories: Underweight &lt;18.5, Normal 18.5–24.9, Overweight 25–29.9, Obese
+                ≥30.</p>
+        </form>
+    </main>
+
+    <div data-include="partials/footer.html"></div>
+</body>
+
+</html>

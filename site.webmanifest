@@ -1,0 +1,20 @@
+{
+    "name": "WellSpring Family Clinic",
+    "short_name": "WellSpring",
+    "start_url": "index.html",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#2f7d6d",
+    "icons": [
+        {
+            "src": "assets/img/logo/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "assets/img/logo/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<script defer src="assets/js/scroll.js"></script>
+
+<head>
+    <meta charset="utf-8" />
+    <title>Contact | WellSpring Family Clinic</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Contact details, map, and contact form." />
+    <link rel="icon" href="favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/layout.css" />
+    <link rel="stylesheet" href="assets/css/components.css" />
+    <link rel="stylesheet" href="assets/css/animations.css" />
+    <link rel="stylesheet" href="assets/css/utilities.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+    <script defer src="assets/js/inject.js"></script>
+    <script defer src="assets/js/validate.js"></script>
+    <script defer src="assets/js/email.js"></script>
+</head>
+
+<body>
+    <div data-include="partials/header.html"></div>
+
+    <main id="main" class="container">
+        <header class="page-header reveal">
+            <h1>Contact Us</h1>
+            <p class="muted">We’re here to help.</p>
+        </header>
+
+        <section class="grid two gap-lg">
+            <div class="card reveal">
+                <h2>Details</h2>
+                <p><strong>Address:</strong> 123 Health St, Melbourne VIC</p>
+                <p><strong>Phone:</strong> <a href="tel:+61355501234">+61 3 5550 1234</a></p>
+                <p><strong>Email:</strong> <a href="mailto:hello@wellspring.example">hello@wellspring.example</a></p>
+                <div class="map mt">
+                    <!-- Simple embed. Replace with your actual map if available -->
+                    <iframe title="Map to WellSpring Clinic"
+                        src="https://www.openstreetmap.org/export/embed.html?bbox=144.94%2C-37.82%2C144.99%2C-37.80&layer=mapnik"
+                        style="border:0" loading="lazy"></iframe>
+                </div>
+            </div>
+
+            <form id="contact-form" class="card reveal" novalidate>
+                <h2>Write to us</h2>
+                <div class="form-row">
+                    <label for="c-name">Name</label>
+                    <input id="c-name" name="name" type="text" required />
+                </div>
+                <div class="form-row">
+                    <label for="c-email">Email</label>
+                    <input id="c-email" name="email" type="email" required />
+                </div>
+                <div class="form-row">
+                    <label for="c-message">Message</label>
+                    <textarea id="c-message" name="message" rows="5" required></textarea>
+                </div>
+                <button class="btn" type="submit">Send Message</button>
+                <div id="contact-status" class="alert mt" role="status" aria-live="polite"></div>
+            </form>
+        </section>
+    </main>
+
+    <div data-include="partials/footer.html"></div>
+</body>
+
+</html>

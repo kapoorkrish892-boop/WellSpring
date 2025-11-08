@@ -1,0 +1,117 @@
+/* Common UI bits */
+
+/* Stylish checkmark list */
+.tick {
+    padding-left: 0;
+    list-style: none;
+}
+
+.tick li {
+    margin: 0.5rem 0;
+    position: relative;
+    padding-left: 1.8em;
+}
+
+.tick li::before {
+    content: '✔';
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: var(--brand);
+    font-weight: 600;
+}
+
+.people {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 1rem;
+}
+
+.people li {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.people img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--border);
+}
+
+/* Form Styles */
+.input-group {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.input-group .unit,
+.input-group select {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    padding: 0.7rem 0.8rem;
+    border-radius: 8px;
+    height: 100%;
+}
+
+.form-row {
+    display: grid;
+    gap: 0.4rem;
+    margin: 0.8rem 0;
+}
+
+.form-row label {
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    border: 1px solid var(--border);
+    padding: 0.8rem 1rem;
+    border-radius: var(--radius);
+    background: var(--bg);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: var(--brand);
+    /* Nice focus ring */
+    box-shadow: 0 0 0 4px rgba(4, 107, 107, 0.1);
+}
+
+.alert {
+    background: #eef6ff;
+    border: 1px solid #dbeafe;
+    color: #1e40af;
+    /* Blue "info" style */
+    border-radius: var(--radius);
+    padding: 0.8rem 1rem;
+    font-weight: 600;
+}
+
+/* Style the status messages */
+#appointment-status:not(:empty),
+#contact-status:not(:empty),
+#bmi-output:not(:empty) {
+    margin-top: 1rem;
+}
+
+
+.map iframe {
+    width: 100%;
+    height: 250px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border);
+}

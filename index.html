@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>WellSpring Family Clinic | Home</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="WellSpring Family Clinic offers family health, immunisations, and GP services." />
+    <link rel="icon" href="favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="manifest" href="site.webmanifest" />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/layout.css" />
+    <link rel="stylesheet" href="assets/css/components.css" />
+    <link rel="stylesheet" href="assets/css/animations.css" />
+    <link rel="stylesheet" href="assets/css/utilities.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+    <script defer src="assets/js/inject.js"></script>
+    <script defer src="assets/js/main.js"></script>
+    <script defer src="assets/js/scroll.js"></script>
+</head>
+
+<body>
+    <div data-include="partials/header.html"></div>
+
+    <main id="main" class="container">
+        <section class="hero reveal" aria-label="Welcome">
+            <div class="hero__content">
+                <h1>WellSpring Family Clinic</h1>
+                <p class="lead">Trusted care for every stage of life.</p>
+                <div class="hours badge">Clinic Hours: Mon–Fri 8:00–18:00, Sat 9:00–13:00</div>
+                <div class="actions">
+                    <a class="btn" href="appointment.html">Request Appointment</a>
+                    <a class="btn btn--ghost" href="services.html">View Services</a>
+                </div>
+            </div>
+            <picture class="hero__image">
+                <img src="assets/img/heroes/clinic-hero.jpg" alt="Reception at WellSpring Family Clinic" />
+            </picture>
+        </section>
+
+        <section class="cards grid gap-lg reveal" aria-label="Featured Services">
+            <article class="card">
+                <h3>General Practice</h3>
+                <p>Comprehensive consultations, preventive care, and ongoing management.</p>
+                <a class="btn btn--small" href="services.html#gp">Learn more</a>
+            </article>
+            <article class="card">
+                <h3>Immunisations</h3>
+                <p>Childhood and adult vaccines, travel shots, and flu clinics.</p>
+                <a class="btn btn--small" href="services.html#immunisations">Learn more</a>
+            </article>
+            <article class="card">
+                <h3>Family Health</h3>
+                <p>Women’s & men’s health, chronic disease care, and check-ups.</p>
+                <a class="btn btn--small" href="services.html#family">Learn more</a>
+            </article>
+        </section>
+
+        <section class="cta band reveal">
+            <div>
+                <h2>Know your BMI</h2>
+                <p>Use our quick Body Mass Index calculator.</p>
+            </div>
+            <a class="btn" href="bmi.html" aria-label="Go to BMI calculator page">Open BMI Calculator</a>
+        </section>
+    </main>
+
+    <div data-include="partials/footer.html"></div>
+</body>
+
+</html>
